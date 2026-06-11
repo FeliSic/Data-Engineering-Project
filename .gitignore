@@ -1,0 +1,29 @@
+# Bloqueo absoluto a dbt global y local
+**/.dbt/
+.dbt/
+**/profiles.yml
+
+# Dependencias de Node
+**/node_modules/
+node_modules/
+
+# Compilación y Caché de Next.js
+**/.next/
+.next/
+
+# Entornos virtuales de Python
+**/env/
+**/env_data/
+**/.venv/
+env/
+env_data/
+
+# Archivos temporales de dbt de compilación
+**/target/
+**/dbt_packages/
+
+# Archivos de variables de entorno (¡Clave!)
+**/.env
+**/.env.local
+**/.env.production
+.env

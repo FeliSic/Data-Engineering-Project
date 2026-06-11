@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: ecom_raw
+    schema: proyecto1-Data-Engineering # El esquema de Neon donde tenés tus tablas raw
+    tables:
+      - name: raw_customers
+      - name: raw_order_items
+      - name: raw_orders

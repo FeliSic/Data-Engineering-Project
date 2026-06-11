@@ -1,0 +1,20 @@
+# --- Datos Sensibles y Credenciales ---
+P2/.env
+P2/*.env
+P2/~/**
+
+# --- Entornos Virtuales (Tu env_data) ---
+P2/env_data/
+
+# --- Caché y Compilados de Python ---
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Archivos de dbt y Logs ---
+P2/pipeline_ecommerce/target/
+P2/pipeline_ecommerce/dbt_packages/
+P2/pipeline_ecommerce/logs/
+P2/logs/
+*.log
