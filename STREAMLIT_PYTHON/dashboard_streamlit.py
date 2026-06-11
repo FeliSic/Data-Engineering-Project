@@ -26,7 +26,7 @@ DB_PORT = os.environ.get("DB_PORT")
 def cargar_datos_neon(year, quarter):
     """Se conecta de forma nativa a Neon DB y descarga los datos filtrados en un DataFrame de Pandas"""
     conn = psycopg2.connect(
-        host=DB_HOST, database=DB_NAME, user=DB_USER, password=DB_PASS, port=DB_PORT
+        host=DB_HOST, database=DB_NAME, user=DB_USER, password=DB_PASS, port=DB_PORT, sslmode='require'
     )
     
     # Construimos la query dinámica basada en el Star Schema que creó dbt
